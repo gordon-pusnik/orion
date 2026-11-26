@@ -261,8 +261,10 @@ Gordon Pusnik
 
 ---
 
-# License
+# Licence
 
-© 2026 Gordon Pusnik. All rights reserved.
+Copyright 2026 Gordon Pusnik and contributors.
 
+Licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE).
 
+Bundled GLEW is covered by [its own license](Lib/glew-2.2.0/LICENSE.txt).
